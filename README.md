@@ -4,6 +4,21 @@ SpamShield is a web app that tells you whether a text message or email is **spam
 
 Final project for CSC/DSP 310 (Data Science) at the University of Rhode Island, Fall 2026.
 
+## Try it
+
+- **Live app:** [ADD STREAMLIT LINK HERE] (runs in the browser, nothing to install)
+- **Full report notebook:** [Open in Google Colab](https://colab.research.google.com/github/danielLinde12/spamshield/blob/main/spamshield_report_app/SpamShield_Report.ipynb), then **Runtime → Run all**. It downloads the data itself; the app launch cells at the end are optional.
+- **Run the app on your own computer** (Python 3.10–3.12):
+  ```bash
+  git clone https://github.com/danielLinde12/spamshield.git
+  cd spamshield/spamshield_report_app
+  python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+  pip install -r requirements.txt
+  streamlit run app.py
+  ```
+
+The app, its trained model and the report notebook are all in [`spamshield_report_app/`](spamshield_report_app/).
+
 ## Team
 
 | Member | Role | Owns |
