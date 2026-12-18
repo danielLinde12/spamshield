@@ -1,0 +1,9 @@
+# For the SpamShield report app (Streamlit Community Cloud reads this file).
+# scikit-learn is pinned to the version Colab used to train spamshield_model.joblib;
+# a different version may fail to load the model.
+scikit-learn==1.6.1
+nltk
+joblib
+pandas
+numpy
+streamlit

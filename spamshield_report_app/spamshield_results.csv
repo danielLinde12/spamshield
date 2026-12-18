@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,F1,CV F1 (train)
+Always 'ham' (dummy),0.8734,0.0,0.0,0.0,
+Naive Bayes,0.9855,0.9677,0.916,0.9412,0.9531
+Logistic Regression,0.9874,0.9836,0.916,0.9486,0.9574
+Linear SVM,0.9894,0.9839,0.9313,0.9569,0.9602
+Decision Tree,0.9787,0.958,0.8702,0.912,0.8998
