@@ -7,7 +7,7 @@ Final project for CSC/DSP 310 (Data Science) at the University of Rhode Island, 
 ## Try it
 
 - **Live app:** https://spamshielddsp310.streamlit.app/ (runs in the browser, nothing to install; if it says the app is asleep, click the button to wake it and wait about 30 seconds)
-- **Full report notebook:** [Open in Google Colab](https://colab.research.google.com/github/danielLinde12/spamshield/blob/main/spamshield_report_app/SpamShield_Report.ipynb), then **Runtime → Run all**. It downloads the data itself; the app launch cells at the end are optional.
+- **Full report notebook:** [Open in Google Colab](https://colab.research.google.com/github/danielLinde12/spamshield/blob/main/spamshield_report_app/SpamShield_ReportFinal.ipynb), then **Runtime → Run all**. It downloads the data itself; the app launch cells at the end are optional.
 - **Run the app on your own computer** (Python 3.10–3.12):
   ```bash
   git clone https://github.com/danielLinde12/spamshield.git
